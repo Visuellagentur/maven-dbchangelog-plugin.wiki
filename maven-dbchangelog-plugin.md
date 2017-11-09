@@ -6,7 +6,7 @@ Welcome to the maven-dbchangelog-plugin wiki!
 
 ## Introduction
 
-The plugin allows you to generate liquibase changelogs from changes made the contents to your database(s).
+The plugin allows you to generate liquibase changelogs from changes made the to the contents of your database(s).
 
 The generated changelogs are classified by their intrinsic nature, namely release, patch or hotfix.
 
